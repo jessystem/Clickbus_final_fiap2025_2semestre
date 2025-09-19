@@ -29,10 +29,13 @@ pip install -r requirements.txt
 Execute o notebook:
 jupyter notebook CLICKBUS_FINAL.ipynb
 
+## 📁 Acesso ao arquivo de dados `df_t.csv`
+
+O arquivo df_t.csv utilizado neste projeto contém dados privados e confidenciais da empresa Clickbus, disponibilizados exclusivamente para fins acadêmicos. Por questões de privacidade e compliance, o acesso ao arquivo completo está restrito à equipe da empresa e aos alunos envolvidos no projeto.
+
+
 Créditos Acadêmicos
 
-Projeto desenvolvido por Jéssica Gamboa Cavalcante 
-
-Curso: FIAP - Data science & data engineering
-
-Semestre: 2º semestre de 2025 
+- Projeto desenvolvido por Jéssica Gamboa Cavalcante /Alexandre Campos/ Aline Formiga
+- Curso: FIAP - Data science & Data Engineering
+- Semestre: 2º semestre de 2025 
